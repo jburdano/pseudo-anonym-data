@@ -1,0 +1,28 @@
+[project]
+name = "pseudo-anonym-data"
+version = "0.1.0"
+description = "Project aims to test pseudonymization and anonymization of sensitive data"
+readme = "README.md"
+authors = [
+    { name = "jburdano", email = "jburdano@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "faker>=40.63.0",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+pseudo-anonym-data = "pseudo-anonym-data:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
